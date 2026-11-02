@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>島嶼續食 • 愛心共好食堂 | 台灣剩食拯救與弱勢尊嚴共餐計畫</title>
+  <meta name="description" content="將格外品與過剩食材化為溫暖熱飯，為街友與生活困難的朋友點亮一盞有尊嚴的燈。結合ESG永續理念、食安冷鏈SOP與合法抵稅憑證，打造企業與公益雙贏的愛心餐廳。">
+  <link rel="icon" type="image/png" href="favicon.png">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d'
+            },
+            warm: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309'
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', '"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(229, 231, 235, 0.8);
+    }
+    .gradient-hero {
+      background: radial-gradient(120% 100% at 50% 10%, #fef3c7 0%, #ecfdf5 45%, #ffffff 100%);
+    }
+    .pattern-grid {
+      background-size: 32px 32px;
+      background-image: linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans">
+
+  <!-- 頂部導航 -->
+  <header class="sticky top-0 z-50 glass-card transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-warm-500 flex items-center justify-center text-white shadow-md shadow-brand-500/20">
+          <i class="fa-solid fa-bowl-food text-xl"></i>
+        </div>
+        <div>
+          <span class="text-xl font-bold tracking-tight text-slate-900 block leading-tight">島嶼續食 • 愛心共好食堂</span>
+          <span class="text-xs text-brand-700 font-semibold tracking-wider uppercase">Food Rescue & Dignity Kitchen</span>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+        <a href="#pain-points" class="hover:text-brand-600 transition-colors">三大核心痛點</a>
+        <a href="#calculator" class="hover:text-brand-600 transition-colors">ESG 影響力試算</a>
+        <a href="#channels" class="hover:text-brand-600 transition-colors">食材合作網絡</a>
+        <a href="#roadmap" class="hover:text-brand-600 transition-colors">籌備藍圖</a>
+        <a href="#safety" class="hover:text-brand-600 transition-colors">食安與免責</a>
+        <a href="#join" class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-brand-600/30 transition-all transform hover:-translate-y-0.5">
+          成為食材夥伴
+        </a>
+      </nav>
+
+      <!-- 行動裝置漢堡選單按鈕 -->
+      <button id="mobile-menu-btn" class="md:hidden text-slate-600 hover:text-slate-900 text-2xl p-2 focus:outline-none">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- 行動裝置下拉選單 -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 space-y-3 bg-white border-b border-slate-200 shadow-lg">
+      <a href="#pain-points" class="block py-2 text-slate-700 font-medium">三大核心痛點</a>
+      <a href="#calculator" class="block py-2 text-slate-700 font-medium">ESG 影響力試算</a>
+      <a href="#channels" class="block py-2 text-slate-700 font-medium">食材合作網絡</a>
+      <a href="#roadmap" class="block py-2 text-slate-700 font-medium">籌備藍圖</a>
+      <a href="#safety" class="block py-2 text-slate-700 font-medium">食安與免責</a>
+      <a href="#join" class="block text-center bg-brand-600 text-white py-3 rounded-xl font-semibold mt-2">成為食材夥伴</a>
+    </div>
+  </header>
+
+  <!-- Hero 視覺區 -->
+  <section class="relative gradient-hero pattern-grid pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      
+      <!-- 專案徽章 -->
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-100/90 text-brand-800 text-xs sm:text-sm font-semibold mb-8 border border-brand-200 shadow-sm animate-pulse">
+        <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+        台灣愛心免費食堂 • 跨界食材募集企劃啟動
+      </div>
+
+      <!-- 主標題 -->
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto mb-6">
+        把過剩的食材，化作溫暖的熱飯<br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-teal-600 to-warm-600">
+          為生活困難的朋友，點亮一盞尊嚴的燈
+        </span>
+      </h1>
+
+      <!-- 副標題 -->
+      <p class="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto mb-10 leading-relaxed font-normal">
+        在台灣，每天有數萬噸品質完好的格外品與即期食材被送往掩埋場；同時，有無數無家者與經濟邊緣戶正為下一餐發愁。<br class="hidden sm:inline">
+        我們以<strong>「ESG 續食循環」</strong>為橋樑，串聯批發市場、量販超市與食品業者，打造具備專業冷鏈與自立培力的共好食堂。
+      </p>
+
+      <!-- CTA 按鈕群 -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto mb-16">
+        <a href="#join" class="w-full sm:w-auto px-8 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-2xl shadow-xl shadow-brand-600/25 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2 text-base">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          登記食材捐贈意向
+        </a>
+        <a href="#pain-points" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-slate-50 text-slate-700 font-semibold rounded-2xl border border-slate-200 shadow-md transition-all flex items-center justify-center gap-2 text-base">
+          <i class="fa-solid fa-lightbulb text-warm-500"></i>
+          了解三大切入痛點
+        </a>
+      </div>
+
+      <!-- 社會影響力核心指標數據 -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto pt-6 border-t border-slate-300/60">
+        <div class="p-4 rounded-2xl bg-white/70 backdrop-blur-sm border border-white shadow-sm">
+          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">360+<span class="text-brand-600 text-lg sm:text-2xl font-bold">萬噸</span></div>
+          <div class="text-xs sm:text-sm text-slate-500 font-medium">台灣每年食物浪費估計</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/70 backdrop-blur-sm border border-white shadow-sm">
+          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">60+<span class="text-warm-600 text-lg sm:text-2xl font-bold">萬人</span></div>
+          <div class="text-xs sm:text-sm text-slate-500 font-medium">邊緣近貧與弱勢生活缺口</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/70 backdrop-blur-sm border border-white shadow-sm">
+          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">100<span class="text-brand-600 text-lg sm:text-2xl font-bold">%</span></div>
+          <div class="text-xs sm:text-sm text-slate-500 font-medium">合法捐贈抵稅憑證開立</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/70 backdrop-blur-sm border border-white shadow-sm">
+          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">2.5<span class="text-teal-600 text-lg sm:text-2xl font-bold">kg</span></div>
+          <div class="text-xs sm:text-sm text-slate-500 font-medium">每搶救1kg剩食可減少碳排</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第一部分：三大核心痛點與切入緣起 -->
+  <section id="pain-points" class="py-20 lg:py-28 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs sm:text-sm font-bold text-brand-700 uppercase tracking-widest mb-2">Pain Points & Strategic Inceptions</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">三大核心痛點與雙贏切入緣起</h3>
+        <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+          愛心食堂若僅訴諸愛心，難以維持常態穩定。我們從<strong>「供應商負擔、法規食安責任、社會尊嚴」</strong>三大維度切入，將善意升級為制度化的永續循環。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- 痛點 1 卡片 -->
+        <div class="flex flex-col bg-slate-50 rounded-3xl p-8 border border-slate-200 hover:shadow-xl hover:border-brand-300 transition-all duration-300 group">
+          <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-sm">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <span class="text-xs font-bold text-brand-700 uppercase tracking-wider mb-2">痛點與切入一 • 供應端</span>
+          <h4 class="text-xl font-bold text-slate-900 mb-4 leading-snug">
+            剩食報廢成本高昂<br>
+            <span class="text-brand-700 font-extrabold">轉型為企業 ESG 減碳夥伴</span>
+          </h4>
+
+          <div class="space-y-4 text-sm text-slate-600 flex-grow">
+            <div class="p-3 bg-red-50/70 border border-red-100 rounded-xl text-red-800">
+              <span class="font-bold flex items-center gap-1.5 mb-1"><i class="fa-solid fa-circle-exclamation text-red-500"></i> 廠商現實痛點：</span>
+              生鮮外觀微瑕（格外品）、即期良品每日大量銷毀。清運報廢費用高昂，焚化掩埋加劇溫室氣體，上市公司面臨沉重 ESG 審查。
+            </div>
+            <div class="p-3 bg-emerald-50/70 border border-emerald-100 rounded-xl text-emerald-900">
+              <span class="font-bold flex items-center gap-1.5 mb-1"><i class="fa-solid fa-circle-check text-emerald-600"></i> 食堂切入緣起：</span>
+              作為企業<strong>「續食轉化基地」</strong>，開立《所得稅法》第36條之捐贈扣除憑證節稅，並按季提供<strong>「食材拯救量與減碳當量報告」</strong>，直接轉化為企業永續年報亮點。
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+            <span>關鍵效益：</span>
+            <span class="font-semibold text-brand-700">清運費歸零 • 合法抵稅 • 減碳加分</span>
+          </div>
+        </div>
+
+        <!-- 痛點 2 卡片 -->
+        <div class="flex flex-col bg-slate-50 rounded-3xl p-8 border border-slate-200 hover:shadow-xl hover:border-warm-300 transition-all duration-300 group">
+          <div class="w-14 h-14 rounded-2xl bg-warm-100 text-warm-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-sm">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <span class="text-xs font-bold text-warm-700 uppercase tracking-wider mb-2">痛點與切入二 • 營運端</span>
+          <h4 class="text-xl font-bold text-slate-900 mb-4 leading-snug">
+            食安責任免責疑慮<br>
+            <span class="text-warm-700 font-extrabold">建構冷鏈SOP與免責備忘錄</span>
+          </h4>
+
+          <div class="space-y-4 text-sm text-slate-600 flex-grow">
+            <div class="p-3 bg-red-50/70 border border-red-100 rounded-xl text-red-800">
+              <span class="font-bold flex items-center gap-1.5 mb-1"><i class="fa-solid fa-circle-exclamation text-red-500"></i> 廠商現實痛點：</span>
+              「想捐卻不敢捐」！廠商最擔憂善意捐贈後若受助者出現食安疑慮，會捲入法律官司與商譽毀滅，且來料品類不均易造成廚房爆倉腐敗。
+            </div>
+            <div class="p-3 bg-amber-50/70 border border-amber-100 rounded-xl text-amber-900">
+              <span class="font-bold flex items-center gap-1.5 mb-1"><i class="fa-solid fa-circle-check text-amber-600"></i> 食堂切入緣起：</span>
+              簽署專業<strong>《善意捐贈免責協議（MOU）》</strong>，嚴格界定驗收責任；搭配商用冷鏈、急速冷凍與<strong>「黑箱菜單（Mystery Box）研發能力」</strong>，無論來何種食材皆能妥善加工。
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+            <span>關鍵效益：</span>
+            <span class="font-semibold text-warm-700">法律責任劃清 • 專業冷鏈品管</span>
+          </div>
+        </div>
+
+        <!-- 痛點 3 卡片 -->
+        <div class="flex flex-col bg-slate-50 rounded-3xl p-8 border border-slate-200 hover:shadow-xl hover:border-teal-300 transition-all duration-300 group">
+          <div class="w-14 h-14 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-sm">
+            <i class="fa-solid fa-users-rays"></i>
+          </div>
+          <span class="text-xs font-bold text-teal-700 uppercase tracking-wider mb-2">痛點與切入三 • 受助端</span>
+          <h4 class="text-xl font-bold text-slate-900 mb-4 leading-snug">
+            排隊施捨傷尊嚴與抗議<br>
+            <span class="text-teal-700 font-extrabold">打造尊嚴共好與自立培力站</span>
+          </h4>
+
+          <div class="space-y-4 text-sm text-slate-600 flex-grow">
+            <div class="p-3 bg-red-50/70 border border-red-100 rounded-xl text-red-800">
+              <span class="font-bold flex items-center gap-1.5 mb-1"><i class="fa-solid fa-circle-exclamation text-red-500"></i> 傳統救濟痛點：</span>
+              街頭發便當人潮聚集引發鄰里抗議（鄰避效應），受助者在眾目睽睽下被標籤化，且純粹救濟無法翻轉貧窮，易形成被動依賴。
+            </div>
+            <div class="p-3 bg-teal-50/70 border border-teal-100 rounded-xl text-teal-900">
+              <span class="font-bold flex items-center gap-1.5 mb-1"><i class="fa-solid fa-circle-check text-teal-600"></i> 食堂切入緣起：</span>
+              採<strong>「待用共好餐館（Pay-it-forward）」</strong>形式，開放社區一般民眾消費交流；引入「以工代餐」與廚務技能訓練，並對接社工媒合就業，讓一頓飯成為自立的起點。
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+            <span>關鍵效益：</span>
+            <span class="font-semibold text-teal-700">融入社區空間 • 培力脫貧重返社會</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第二部分：互動式 ESG 影響力試算器 -->
+  <section id="calculator" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+    <!-- 背景裝飾光暈 -->
+    <div class="absolute -top-32 -left-32 w-96 h-96 bg-brand-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-warm-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="px-3.5 py-1.5 rounded-full bg-brand-500/20 text-brand-400 text-xs font-bold uppercase tracking-wider border border-brand-500/30">
+          Interactive ESG Estimator
+        </span>
+        <h3 class="text-3xl sm:text-4xl font-extrabold mt-4">企業與農產夥伴：續食影響力即時試算</h3>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+          拖動滑桿選擇貴單位每月預估可提撥的格外品、即期良品重量，即可即時預估轉換的社會與環境價值。
+        </p>
+      </div>
+
+      <div class="bg-slate-800/90 rounded-3xl p-6 sm:p-10 border border-slate-700 shadow-2xl backdrop-blur-xl">
+        <!-- 滑桿區塊 -->
+        <div class="mb-10">
+          <div class="flex justify-between items-center mb-3">
+            <label for="food-slider" class="text-base sm:text-lg font-semibold text-slate-200">
+              每月預計提供食材量：
+            </label>
+            <span class="text-2xl sm:text-3xl font-black text-brand-400 font-mono">
+              <span id="slider-val">1,000</span> <span class="text-base font-medium text-slate-300">公斤 / 月</span>
+            </span>
+          </div>
+          <input 
+            type="range" 
+            id="food-slider" 
+            min="100" 
+            max="10000" 
+            step="100" 
+            value="1000" 
+            class="w-full h-3 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-brand-500"
+          >
+          <div class="flex justify-between text-xs text-slate-400 mt-2">
+            <span>小農合作社 (100 kg)</span>
+            <span>中型批發/超商 (1,000 kg)</span>
+            <span>大型拍賣市場/加工廠 (10,000 kg)</span>
+          </div>
+        </div>
+
+        <!-- 試算結果呈現 -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-slate-700/80">
+          
+          <div class="bg-slate-700/50 p-6 rounded-2xl border border-slate-600/50 text-center">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-warm-500/20 text-warm-400 flex items-center justify-center text-xl mb-3">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="text-xs text-slate-400 font-medium mb-1">可轉化愛心營養熱食</div>
+            <div class="text-3xl font-black text-warm-400 font-mono tracking-tight" id="calc-meals">
+              2,200
+            </div>
+            <div class="text-xs text-slate-400 mt-1">份飽餐 / 每月</div>
+          </div>
+
+          <div class="bg-slate-700/50 p-6 rounded-2xl border border-slate-600/50 text-center">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-3">
+              <i class="fa-solid fa-cloud-arrow-down"></i>
+            </div>
+            <div class="text-xs text-slate-400 font-medium mb-1">減少溫室氣體碳排放</div>
+            <div class="text-3xl font-black text-emerald-400 font-mono tracking-tight" id="calc-carbon">
+              2.50
+            </div>
+            <div class="text-xs text-slate-400 mt-1">公噸 $tCO_2e$ / 月</div>
+          </div>
+
+          <div class="bg-slate-700/50 p-6 rounded-2xl border border-slate-600/50 text-center">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl mb-3">
+              <i class="fa-solid fa-receipt"></i>
+            </div>
+            <div class="text-xs text-slate-400 font-medium mb-1">估計節省報廢清運規費</div>
+            <div class="text-3xl font-black text-blue-400 font-mono tracking-tight" id="calc-waste">
+              NT$ 6,000
+            </div>
+            <div class="text-xs text-slate-400 mt-1">加計抵稅收據效益更高</div>
+          </div>
+
+        </div>
+
+        <div class="mt-8 text-center">
+          <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+            * 試算依據：聯合國糧農組織（FAO）及台灣環境部食物浪費換算公式（每公斤食材約提供 2.2 份餐食、避免約 2.5 kg 溫室氣體碳排，清運處置規費以 NT$ 6/kg 估算）。
+          </p>
+          <a href="#join" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-500 hover:bg-brand-600 text-slate-950 font-bold rounded-xl transition-all">
+            <i class="fa-solid fa-file-signature"></i>
+            索取貴公司專屬 ESG 續食合作提案書
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第三部分：台灣在地 4 大食材合作渠道 -->
+  <section id="channels" class="py-20 lg:py-28 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs sm:text-sm font-bold text-brand-700 uppercase tracking-widest mb-2">Taiwan Food Partners</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">台灣在地 4 大食材對接合作網絡</h3>
+        <p class="mt-4 text-base sm:text-lg text-slate-600">
+          針對不同類型的食材源頭，規劃專業的收運、冷鏈分檢與料理路徑，確保每日供餐品類齊全均衡。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- 渠道 1 -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">蔬果生鮮類</span>
+                <h4 class="text-lg font-bold text-slate-900">果菜拍賣市場與小農合作社</h4>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 mb-4">
+                <strong>潛在對象：</strong>台北農產運銷（北農）、三重果菜市場、西螺拍賣場、台灣各地有機友善小農。
+              </p>
+              <div class="bg-slate-50 p-4 rounded-xl text-xs space-y-2 text-slate-600 border border-slate-100">
+                <div><strong>• 供應型態：</strong>拍賣結餘品、瓜果外觀格外品、暴產期葉菜。</div>
+                <div><strong>• 料理轉化：</strong>經洗選後，當日烹調或熬煮大鍋精力蔬菜高湯，急凍保存備用。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 渠道 2 -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span class="text-xs font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200">即期與烘焙</span>
+                <h4 class="text-lg font-bold text-slate-900">量販零售龍頭之續食專案</h4>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 mb-4">
+                <strong>潛在對象：</strong>家樂福文教基金會（續食計畫）、全聯福利中心（惜食專案）、Mia C'bon。
+              </p>
+              <div class="bg-slate-50 p-4 rounded-xl text-xs space-y-2 text-slate-600 border border-slate-100">
+                <div><strong>• 供應型態：</strong>當日閉店未售出之歐式麵包、即期冷藏品、外箱凹損乾貨。</div>
+                <div><strong>• 料理轉化：</strong>作為餐前飽食主食配給、麵包布丁甜點烘焙，或製作家庭續食餐包。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 渠道 3 -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-box-open"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">乾糧物資主食</span>
+                <h4 class="text-lg font-bold text-slate-900">專業食物銀行倉儲與配發系統</h4>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 mb-4">
+                <strong>潛在對象：</strong>台灣全民食物銀行協會、中華基督教救助協會（1919 食物銀行）、安得烈慈善協會。
+              </p>
+              <div class="bg-slate-50 p-4 rounded-xl text-xs space-y-2 text-slate-600 border border-slate-100">
+                <div><strong>• 供應型態：</strong>大宗白米、麵條、沙拉油、調味醬料、罐頭等耐儲存主食。</div>
+                <div><strong>• 料理轉化：</strong>作為食堂最關鍵的每日基礎主食基底，確保熱量供給不中斷。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 渠道 4 -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-industry"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span class="text-xs font-bold text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-full border border-purple-200">蛋白質與邊角料</span>
+                <h4 class="text-lg font-bold text-slate-900">團膳中央廚房與初級加工廠</h4>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 mb-4">
+                <strong>潛在對象：</strong>學校營養午餐團膳廠、在地手工豆腐豆漿店、肉品分切修整廠。
+              </p>
+              <div class="bg-slate-50 p-4 rounded-xl text-xs space-y-2 text-slate-600 border border-slate-100">
+                <div><strong>• 供應型態：</strong>肉品修整邊角肉、優質大豆豆渣與格外豆腐、新鮮熬湯骨。</div>
+                <div><strong>• 料理轉化：</strong>製作肉燥、燉湯底、高蛋白豆渣獅子頭，補充受助者關鍵蛋白質營養。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第四部分：五步籌備與落地藍圖 -->
+  <section id="roadmap" class="py-20 lg:py-28 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs sm:text-sm font-bold text-brand-700 uppercase tracking-widest mb-2">Roadmap to Launch</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">餐廳籌備落地五步執行藍圖</h3>
+        <p class="mt-4 text-base sm:text-lg text-slate-600">
+          從法規資格建立、空間冷鏈規劃到供應鏈試運轉，穩健走好每一步。
+        </p>
+      </div>
+
+      <div class="relative">
+        <!-- 連接軸線 (桌面端) -->
+        <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-1 bg-slate-200 -translate-y-1/2 z-0"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 relative z-10">
+          
+          <!-- Step 1 -->
+          <div class="bg-white rounded-2xl p-6 border-2 border-brand-500 shadow-md flex flex-col text-center">
+            <div class="w-10 h-10 rounded-full bg-brand-600 text-white font-extrabold flex items-center justify-center mx-auto mb-4 text-sm shadow-md shadow-brand-600/30">
+              1
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-2">法人資格登記</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              向社會局登記成立社團法人或地方慈善協會，取得合法受贈與開立營利事業抵稅收據資格。
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col text-center">
+            <div class="w-10 h-10 rounded-full bg-slate-800 text-white font-extrabold flex items-center justify-center mx-auto mb-4 text-sm">
+              2
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-2">冷鏈硬體選址</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              選址規劃商用廚房排污與消防，配置大型急速冷凍櫃、低溫保鮮冷藏與商用高溫殺菌設備。
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col text-center">
+            <div class="w-10 h-10 rounded-full bg-slate-800 text-white font-extrabold flex items-center justify-center mx-auto mb-4 text-sm">
+              3
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-2">供應商 MOU 簽署</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              鎖定 2~3 家核心農產市場與量販店，簽訂食材善意免責協議，測試每週固定進貨點交運轉。
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col text-center">
+            <div class="w-10 h-10 rounded-full bg-slate-800 text-white font-extrabold flex items-center justify-center mx-auto mb-4 text-sm">
+              4
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-2">混成試營運供餐</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              採「以工代餐」與「待用餐」預約登記制，邀請弱勢朋友與社區長者試餐，控管人流並優化出餐節奏。
+            </p>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col text-center">
+            <div class="w-10 h-10 rounded-full bg-slate-800 text-white font-extrabold flex items-center justify-center mx-auto mb-4 text-sm">
+              5
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-2">ESG 影響力擴張</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              產出季度續食減碳成果報告，吸引更多上市櫃企業與品牌基金會加入長期包月認養計畫。
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第五部分：食安保障與免責機制 -->
+  <section id="safety" class="py-20 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-lg">
+        <div class="flex flex-col md:flex-row items-center gap-8">
+          
+          <div class="w-20 h-20 rounded-3xl bg-amber-100 text-amber-700 flex items-center justify-center text-4xl shrink-0">
+            <i class="fa-solid fa-file-contract"></i>
+          </div>
+
+          <div>
+            <span class="text-xs font-bold text-amber-700 uppercase tracking-widest">Food Safety & Legal Assurance</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+              讓善意無後顧之憂：嚴謹的食安責任分界
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+              許多廠商之所以裹足不前，是害怕若受助者發生腸胃不適，善意反成訴訟與公關災難。我們建立三道防火牆，保護每位慷慨解囊的合作夥伴：
+            </p>
+          </div>
+
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8 pt-8 border-t border-slate-100">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/60">
+            <div class="font-bold text-slate-900 text-sm mb-1 flex items-center gap-2">
+              <i class="fa-solid fa-signature text-amber-600"></i> 善意免責協議（MOU）
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              簽署正式物資受贈切結，載明食材一經交接驗收，後續烹調、保存與食用風險全數由食堂專責承擔。
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/60">
+            <div class="font-bold text-slate-900 text-sm mb-1 flex items-center gap-2">
+              <i class="fa-solid fa-temperature-arrow-down text-blue-600"></i> 低溫冷鏈全時溫控
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              生鮮自交貨至後廚烹調均維持符合食品衛生標準之保溫箱或冷藏車，落實生熟食嚴格分流。
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/60">
+            <div class="font-bold text-slate-900 text-sm mb-1 flex items-center gap-2">
+              <i class="fa-solid fa-certificate text-emerald-600"></i> 合格餐飲專業廚務
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              由具備中餐烹調丙/乙級證照廚師主持，制定標準烹調與高溫殺菌驗收 SOP，每天留樣抽驗 48 小時備查。
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第六部分：供貨合作意向登記表單 -->
+  <section id="join" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <span class="text-xs font-bold text-brand-700 uppercase tracking-widest mb-2 block">Partner With Us</span>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900">成為愛心食材合作夥伴</h3>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base">
+          無論您是小農合作社、量販賣場、食品廠或團膳中央廚房，歡迎填寫意向，我們將有專人與您聯繫對接！
+        </p>
+      </div>
+
+      <form id="partner-form" class="bg-slate-50 rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm space-y-6">
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-2">單位 / 公司名稱 *</label>
+            <input type="text" required placeholder="例如：綠光有機合作社、陽光量販店" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none text-sm bg-white">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-2">單位類別 *</label>
+            <select class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none text-sm bg-white">
+              <option value="farm">蔬果小農 / 果菜拍賣批發商</option>
+              <option value="retail">量販超市 / 生鮮零售門市</option>
+              <option value="factory">食品製造 / 初級加工廠</option>
+              <option value="catering">團膳公司 / 餐廳中央廚房</option>
+              <option value="bakery">麵包烘焙店 / 糕餅業者</option>
+              <option value="other">其他企業 / 一般愛心贊助者</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-2">聯絡人姓名 *</label>
+            <input type="text" required placeholder="王經理" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none text-sm bg-white">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-2">聯絡電話 / 手機 *</label>
+            <input type="tel" required placeholder="0912-345-678" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none text-sm bg-white">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-2">電子郵件 *</label>
+          <input type="email" required placeholder="contact@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none text-sm bg-white">
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-2">預計可提供之食材類別與數量估算</label>
+          <textarea rows="3" placeholder="例如：每月約有 200kg 之季節格外葉菜，或每週三、五可提供未售出歐式麵包約 50 個..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none text-sm bg-white"></textarea>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs text-slate-500">
+          <input type="checkbox" id="tax-receipt" checked class="rounded text-brand-600 focus:ring-brand-500">
+          <label for="tax-receipt">後續需要開立營利事業物資捐贈扣抵稅額收據</label>
+        </div>
+
+        <button type="submit" class="w-full py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-2xl shadow-lg shadow-brand-600/30 transition-all text-base flex items-center justify-center gap-2">
+          <i class="fa-solid fa-paper-plane"></i>
+          送出合作意向登記
+        </button>
+
+      </form>
+
+      <!-- 提交成功彈窗提示 -->
+      <div id="success-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-8 max-w-md w-full text-center shadow-2xl animate-fade-in">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto mb-4">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-2">感謝您的熱忱善意！</h4>
+          <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+            我們已收到您的食材合作意願登記！籌備團隊將於 24 小時內與您聯繫，並寄送《企業續食專案合作備忘錄與 ESG 抵稅流程手冊》。
+          </p>
+          <button id="close-modal-btn" class="w-full py-3 bg-slate-900 hover:bg-slate-800 text-white font-semibold rounded-xl transition-colors">
+            確認並關閉
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 頁尾 -->
+  <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      
+      <div class="flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold">
+          <i class="fa-solid fa-bowl-food"></i>
+        </div>
+        <span class="text-white font-bold text-base">島嶼續食 • 愛心共好食堂</span>
+      </div>
+
+      <div class="text-center md:text-right text-xs space-y-1">
+        <p>本企劃致力於推動台灣食物不浪費與弱勢尊嚴共餐，依《所得稅法》與食安法規建構運作。</p>
+        <p>© 2026 Taiwan Food Rescue & Dignity Kitchen Project. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- 互動腳本 -->
+  <script>
+    // 試算器邏輯
+    const slider = document.getElementById('food-slider');
+    const sliderVal = document.getElementById('slider-val');
+    const calcMeals = document.getElementById('calc-meals');
+    const calcCarbon = document.getElementById('calc-carbon');
+    const calcWaste = document.getElementById('calc-waste');
+
+    function updateCalculator() {
+      const kg = parseInt(slider.value);
+      sliderVal.textContent = kg.toLocaleString();
+      
+      // 1kg ≈ 2.2 份餐
+      const meals = Math.round(kg * 2.2);
+      calcMeals.textContent = meals.toLocaleString();
+      
+      // 1kg 減少浪費 ≈ 2.5 kg CO2e
+      const carbon = ((kg * 2.5) / 1000).toFixed(2);
+      calcCarbon.textContent = carbon;
+      
+      // 清運費約 NT$ 6 / kg
+      const wasteFee = Math.round(kg * 6);
+      calcWaste.textContent = 'NT$ ' + wasteFee.toLocaleString();
+    }
+
+    slider.addEventListener('input', updateCalculator);
+
+    // 行動選單切換
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // 表單提交互動
+    const form = document.getElementById('partner-form');
+    const modal = document.getElementById('success-modal');
+    const closeModal = document.getElementById('close-modal-btn');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      modal.classList.remove('hidden');
+    });
+
+    closeModal.addEventListener('click', () => {
+      modal.classList.add('hidden');
+      form.reset();
+      updateCalculator();
+    });
+  </script>
+</body>
+</html>
