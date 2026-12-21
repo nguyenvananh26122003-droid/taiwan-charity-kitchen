@@ -78,12 +78,15 @@
         </div>
       </div>
 
-      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+      <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600">
         <a href="#pain-points" class="hover:text-brand-600 transition-colors">三大核心痛點</a>
         <a href="#calculator" class="hover:text-brand-600 transition-colors">ESG 影響力試算</a>
         <a href="#channels" class="hover:text-brand-600 transition-colors">食材合作網絡</a>
         <a href="#roadmap" class="hover:text-brand-600 transition-colors">籌備藍圖</a>
         <a href="#safety" class="hover:text-brand-600 transition-colors">食安與免責</a>
+        <a href="#final-upgrade" class="text-warm-700 bg-warm-50 hover:bg-warm-100 border border-warm-200 px-3.5 py-1.5 rounded-full font-bold transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-rocket text-warm-600"></i> 期末實踐升級
+        </a>
         <a href="#join" class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-brand-600/30 transition-all transform hover:-translate-y-0.5">
           成為食材夥伴
         </a>
@@ -95,14 +98,41 @@
       </button>
     </div>
 
+    <!-- 期末實踐升級 1~6 步驟快速錨點導覽列 (桌面版) -->
+    <div class="hidden md:block border-t border-slate-200/80 bg-brand-50/80 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-3 overflow-x-auto">
+        <span class="text-xs font-extrabold text-brand-800 whitespace-nowrap flex items-center gap-1.5">
+          <span class="inline-flex items-center justify-center w-5 h-5 rounded-md bg-brand-600 text-white text-[10px]"><i class="fa-solid fa-trophy"></i></span>
+          期末實踐升級專區：
+        </span>
+        <div class="flex items-center gap-2 text-xs font-semibold">
+          <a href="#final-step1" class="px-3 py-1 rounded-full bg-white hover:bg-brand-600 hover:text-white text-slate-700 border border-slate-200 transition-colors whitespace-nowrap">1. 三層次與盲點</a>
+          <a href="#final-step2" class="px-3 py-1 rounded-full bg-white hover:bg-brand-600 hover:text-white text-slate-700 border border-slate-200 transition-colors whitespace-nowrap">2. 預算與損益平衡</a>
+          <a href="#final-step3" class="px-3 py-1 rounded-full bg-white hover:bg-brand-600 hover:text-white text-slate-700 border border-slate-200 transition-colors whitespace-nowrap">3. 供應鏈與備案</a>
+          <a href="#final-step4" class="px-3 py-1 rounded-full bg-white hover:bg-brand-600 hover:text-white text-slate-700 border border-slate-200 transition-colors whitespace-nowrap">4. 12 週甘特圖</a>
+          <a href="#final-step5" class="px-3 py-1 rounded-full bg-white hover:bg-brand-600 hover:text-white text-slate-700 border border-slate-200 transition-colors whitespace-nowrap">5. 公關與促銷</a>
+          <a href="#final-step6" class="px-3 py-1 rounded-full bg-white hover:bg-brand-600 hover:text-white text-slate-700 border border-slate-200 transition-colors whitespace-nowrap">6. KPI 與軸轉</a>
+        </div>
+      </div>
+    </div>
+
     <!-- 行動裝置下拉選單 -->
-    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 space-y-3 bg-white border-b border-slate-200 shadow-lg">
-      <a href="#pain-points" class="block py-2 text-slate-700 font-medium">三大核心痛點</a>
-      <a href="#calculator" class="block py-2 text-slate-700 font-medium">ESG 影響力試算</a>
-      <a href="#channels" class="block py-2 text-slate-700 font-medium">食材合作網絡</a>
-      <a href="#roadmap" class="block py-2 text-slate-700 font-medium">籌備藍圖</a>
-      <a href="#safety" class="block py-2 text-slate-700 font-medium">食安與免責</a>
-      <a href="#join" class="block text-center bg-brand-600 text-white py-3 rounded-xl font-semibold mt-2">成為食材夥伴</a>
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 space-y-2 bg-white border-b border-slate-200 shadow-lg max-h-[80vh] overflow-y-auto">
+      <div class="text-xs font-bold text-slate-400 uppercase tracking-wider pt-2">期中核心企劃</div>
+      <a href="#pain-points" class="block py-1.5 text-slate-700 font-medium">三大核心痛點</a>
+      <a href="#calculator" class="block py-1.5 text-slate-700 font-medium">ESG 影響力試算</a>
+      <a href="#channels" class="block py-1.5 text-slate-700 font-medium">食材合作網絡</a>
+      <a href="#roadmap" class="block py-1.5 text-slate-700 font-medium">籌備藍圖</a>
+      <a href="#safety" class="block py-1.5 text-slate-700 font-medium">食安與免責</a>
+      <div class="text-xs font-bold text-brand-700 uppercase tracking-wider pt-3 border-t border-slate-100">期末實踐升級專區</div>
+      <a href="#final-upgrade" class="block py-1.5 text-warm-700 font-bold">期末實踐升級總覽</a>
+      <a href="#final-step1" class="block py-1.5 text-slate-700 font-medium">1. 產品三層次洋蔥模型與盲點修補</a>
+      <a href="#final-step2" class="block py-1.5 text-slate-700 font-medium">2. 初期預算與損益平衡試算表</a>
+      <a href="#final-step3" class="block py-1.5 text-slate-700 font-medium">3. 資源供應鏈與風險應變備案</a>
+      <a href="#final-step4" class="block py-1.5 text-slate-700 font-medium">4. 12 週視覺化執行甘特圖</a>
+      <a href="#final-step5" class="block py-1.5 text-slate-700 font-medium">5. 公關事件行銷與促銷方案</a>
+      <a href="#final-step6" class="block py-1.5 text-slate-700 font-medium">6. 30/60/90 天 KPI 儀表板與軸轉</a>
+      <a href="#join" class="block text-center bg-brand-600 text-white py-3 rounded-xl font-semibold mt-3">成為食材夥伴</a>
     </div>
   </header>
 
@@ -600,6 +630,618 @@
             </div>
             <p class="text-xs text-slate-500 leading-relaxed">
               由具備中餐烹調丙/乙級證照廚師主持，制定標準烹調與高溫殺菌驗收 SOP，每天留樣抽驗 48 小時備查。
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===================================================================== -->
+  <!-- 期末實踐升級專區：SOP 階段 4 執行與控制 × 階段 5 完整整合與發布        -->
+  <!-- ===================================================================== -->
+  <section id="final-upgrade" class="py-20 lg:py-28 bg-gradient-to-b from-emerald-50/60 via-slate-50 to-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+      <!-- 專區總覽標頭 -->
+      <div class="text-center max-w-4xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-warm-100 text-warm-700 text-xs sm:text-sm font-bold border border-warm-200 shadow-sm mb-4">
+          <i class="fa-solid fa-trophy text-warm-600"></i>
+          SOP 階段 4 執行與控制 × 階段 5 完整整合與發布
+        </div>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
+          期末實踐升級專區：<span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-700 to-warm-600">從公益構想到永續營運</span>
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+          延續期中「島嶼續食 • 愛心共好食堂」的三大痛點與 ESG 藍圖，本專區補齊 <strong>6 大落地實戰模組</strong>，透過商業模式防呆、財務損益精算、供應鏈風險控管、12 週甘特圖與量化 KPI 儀表板，打造真正可執行的社會企業企劃。
+        </p>
+        <!-- 快速跳轉膠囊 -->
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-2.5 text-xs font-semibold">
+          <a href="#final-step1" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 shadow-sm transition-all">步驟 1｜三層次與盲點</a>
+          <a href="#final-step2" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 shadow-sm transition-all">步驟 2｜預算與損益平衡</a>
+          <a href="#final-step3" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 shadow-sm transition-all">步驟 3｜供應鏈與備案</a>
+          <a href="#final-step4" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 shadow-sm transition-all">步驟 4｜12 週甘特圖</a>
+          <a href="#final-step5" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 shadow-sm transition-all">步驟 5｜公關與促銷</a>
+          <a href="#final-step6" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 shadow-sm transition-all">步驟 6｜KPI 與軸轉</a>
+        </div>
+      </div>
+
+      <!-- =============================================================== -->
+      <!-- 步驟 1：產品三層次洋蔥模型與盲點修補                            -->
+      <!-- =============================================================== -->
+      <div id="final-step1" class="scroll-mt-36 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-bold text-brand-700 uppercase tracking-widest">Final Step 01 • Product Onion Model & Blind-Spot Fixes</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">1. 產品三層次洋蔥模型與商業盲點修補</h3>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200 self-start">
+            <i class="fa-solid fa-layer-group"></i> 核心定位升級
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- 左側：三層次洋蔥模型視覺化 -->
+          <div class="lg:col-span-6 bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <h4 class="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-bullseye text-brand-600"></i>
+                產品整體概念三層次（以「共好續食供餐服務」為核心）
+              </h4>
+              <p class="text-xs text-slate-500 mb-6">由內而外層層包覆，同時滿足「企業 ESG 減碳」與「社區尊嚴共餐」雙邊需求。</p>
+            </div>
+
+            <!-- 同心洋蔥層次卡片 -->
+            <div class="rounded-3xl bg-teal-50 border-2 border-teal-200 p-5 space-y-4">
+              <div class="flex items-start gap-3">
+                <span class="px-2.5 py-1 rounded-lg bg-teal-600 text-white text-xs font-bold shrink-0">外層｜延伸利益</span>
+                <div class="text-xs sm:text-sm text-teal-950 leading-relaxed">
+                  <strong>尊嚴培力與永續認證：</strong>社區「待用共好餐桌」去標籤化空間、受助者「以工代餐」廚務培力與社工媒合、線上 ESG 減碳儀表板與《所得稅法》第 36 條合法抵稅憑證。
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-amber-50 border-2 border-amber-200 p-4 space-y-3">
+                <div class="flex items-start gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-warm-600 text-white text-xs font-bold shrink-0">中層｜有形產品</span>
+                  <div class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+                    <strong>標準化餐食與合規文件：</strong>每日現煮「黑箱續食營養餐盒」（三菜一主食＋精力蔬菜湯）、4°C 冷鏈點交驗收服務、專屬《善意捐贈免責 MOU》與季度減碳成果書。
+                  </div>
+                </div>
+
+                <div class="rounded-xl bg-brand-600 text-white p-4 shadow-md shadow-brand-600/20">
+                  <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-100 mb-1">
+                    <i class="fa-solid fa-heart"></i> 核心｜核心利益 (Core Benefit)
+                  </div>
+                  <p class="text-sm font-bold leading-relaxed">
+                    將「原本被浪費的剩食」，無痛轉化為「有尊嚴的溫飽」與「可量化的企業 ESG 減碳影響力」。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右側：嚴格投資人視角 2 大商業盲點與修補 -->
+          <div class="lg:col-span-6 flex flex-col gap-6 justify-between">
+            <!-- 盲點 1 -->
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-brand-300 transition-colors">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-red-50 text-red-700 border border-red-200">
+                  <i class="fa-solid fa-triangle-exclamation mr-1"></i> 商業盲點一｜現金流永續性
+                </span>
+                <span class="text-xs font-bold text-brand-700">雙軌造血修補</span>
+              </div>
+              <h5 class="font-bold text-slate-900 text-base mb-2">質疑：僅靠企業捐贈與愛心善款，遇到景氣寒冬恐立即斷炊？</h5>
+              <div class="p-3.5 rounded-xl bg-emerald-50/80 border border-emerald-200 text-xs sm:text-sm text-emerald-950 leading-relaxed">
+                <strong><i class="fa-solid fa-wrench text-emerald-600 mr-1"></i> 修補解方：</strong>
+                建立<strong>「商業造血＋公益供餐」雙軌制</strong>！開放社區上班族購買「NT$ 250 共好倍愛餐組（1 份自用健康餐＋1 份認購待用餐）」，並推出企業「ESG 續食包月認養（NT$ 15,000/月）」，以穩定商業毛利交叉補貼免費愛心餐。
+              </div>
+            </div>
+
+            <!-- 盲點 2 -->
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-warm-300 transition-colors">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-red-50 text-red-700 border border-red-200">
+                  <i class="fa-solid fa-triangle-exclamation mr-1"></i> 商業盲點二｜來料波動與食安
+                </span>
+                <span class="text-xs font-bold text-warm-700">基底庫存修補</span>
+              </div>
+              <h5 class="font-bold text-slate-900 text-base mb-2">質疑：捐贈生鮮品項與數量每日劇烈波動，廚房如何穩定出餐且兼顧食安？</h5>
+              <div class="p-3.5 rounded-xl bg-amber-50/80 border border-amber-200 text-xs sm:text-sm text-amber-950 leading-relaxed">
+                <strong><i class="fa-solid fa-wrench text-amber-600 mr-1"></i> 修補解方：</strong>
+                建立<strong>「40% 乾糧安全庫存＋60% 黑箱菜單」</strong>機制，以耐放白米、麵條、豆類與冷凍高湯磚作為穩定基底；所有進貨生鮮嚴格執行 4°C 冷鏈點交、48 小時留樣備查與產品責任險覆蓋。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =============================================================== -->
+      <!-- 步驟 2：初期預算與損益平衡試算表                                -->
+      <!-- =============================================================== -->
+      <div id="final-step2" class="scroll-mt-36 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-bold text-brand-700 uppercase tracking-widest">Final Step 02 • Startup Budget & Break-Even Analysis</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">2. 初期開辦預算、定價策略與損益平衡試算表</h3>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200 self-start">
+            <i class="fa-solid fa-calculator"></i> 微型創業財務控制
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-10">
+          <!-- 1. 初期開辦預算表 -->
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+            <h4 class="font-bold text-slate-900 text-base mb-4 flex items-center justify-between">
+              <span><i class="fa-solid fa-coins text-warm-600 mr-2"></i> 初期開辦預算（固定成本）</span>
+              <span class="text-sm font-black text-brand-700">合計 NT$ 48,000</span>
+            </h4>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs sm:text-sm">
+                <thead>
+                  <tr class="border-b border-slate-200 text-slate-500">
+                    <th class="py-2 font-semibold">項目類別</th>
+                    <th class="py-2 font-semibold">用途說明</th>
+                    <th class="py-2 font-semibold text-right">金額 (NT$)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200/70 text-slate-700">
+                  <tr>
+                    <td class="py-2.5 font-medium">共享商用廚房</td>
+                    <td class="py-2.5 text-xs text-slate-500">試營運時段租賃與水電押金</td>
+                    <td class="py-2.5 text-right font-mono font-semibold">18,000</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 font-medium">冷鏈保溫設備</td>
+                    <td class="py-2.5 text-xs text-slate-500">冷凍櫃備品、4°C 保溫箱、探針溫度計</td>
+                    <td class="py-2.5 text-right font-mono font-semibold">12,000</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 font-medium">食安與法務規費</td>
+                    <td class="py-2.5 text-xs text-slate-500">產品責任險、MOU 審查、法人申請</td>
+                    <td class="py-2.5 text-right font-mono font-semibold">8,000</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 font-medium">環保包材與軟裝</td>
+                    <td class="py-2.5 text-xs text-slate-500">首批植纖餐盒、QR Code 菜單立牌</td>
+                    <td class="py-2.5 text-right font-mono font-semibold">6,000</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 font-medium">數位與廣宣製作</td>
+                    <td class="py-2.5 text-xs text-slate-500">官網網域、核銷系統與開幕傳單</td>
+                    <td class="py-2.5 text-right font-mono font-semibold">4,000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 2. 單組變動成本與 BEP 公式 -->
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+            <div>
+              <h4 class="font-bold text-slate-900 text-base mb-4 flex items-center justify-between">
+                <span><i class="fa-solid fa-tags text-brand-600 mr-2"></i> 主力商品結構：《共好倍愛餐組》NT$ 250</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-brand-100 text-brand-800">毛利率 60.0%</span>
+              </h4>
+              <p class="text-xs text-slate-500 mb-3">含 1 份自用健康餐盒 ＋ 1 份社區待用愛心餐（採價值錨定定價，單買健康餐 NT$ 130 襯托雙倍組高價值感）。</p>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+                <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
+                  <div class="text-[11px] text-slate-500">補強乾糧調味料</div>
+                  <div class="font-mono font-bold text-slate-900 mt-0.5">NT$ 55</div>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
+                  <div class="text-[11px] text-slate-500">雙份環保包材</div>
+                  <div class="font-mono font-bold text-slate-900 mt-0.5">NT$ 22</div>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
+                  <div class="text-[11px] text-slate-500">水電瓦斯耗材</div>
+                  <div class="font-mono font-bold text-slate-900 mt-0.5">NT$ 18</div>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
+                  <div class="text-[11px] text-slate-500">金流手續費</div>
+                  <div class="font-mono font-bold text-slate-900 mt-0.5">NT$ 5</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-2xl p-5">
+              <div class="text-xs text-brand-400 font-bold uppercase tracking-wider mb-1">損益平衡點（Break-Even Point）精算</div>
+              <div class="text-sm sm:text-base font-mono font-bold">
+                固定成本 NT$ 48,000 ÷ 每組貢獻毛利 NT$ 150 ＝ <span class="text-2xl text-warm-400">320 組</span>
+              </div>
+              <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                每組變動成本 NT$ 100，貢獻毛利 NT$ 150。只要 3 個月內累計售出 <strong>320 組</strong>（平均每日約 4 組），即可全數回收初期開辦費，並同步免費供出 320 份愛心待用餐！
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 前 3 個月營收與現金流預估表 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <div class="px-6 py-4 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <h4 class="font-bold text-sm sm:text-base flex items-center gap-2">
+              <i class="fa-solid fa-chart-line text-brand-400"></i>
+              前 3 個月現金流與損益平衡預估表
+            </h4>
+            <span class="text-xs text-emerald-300 font-semibold">預估第 3 個月底正式跨過損益平衡點（BEP）</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead class="bg-slate-50 text-slate-600 border-b border-slate-200">
+                <tr>
+                  <th class="px-6 py-3 font-bold">營運月份</th>
+                  <th class="px-6 py-3 font-bold">預估銷量（組）</th>
+                  <th class="px-6 py-3 font-bold">預估營收（NT$）</th>
+                  <th class="px-6 py-3 font-bold">變動成本（NT$）</th>
+                  <th class="px-6 py-3 font-bold">當月貢獻毛利</th>
+                  <th class="px-6 py-3 font-bold">累計毛利 / 狀態</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td class="px-6 py-3.5 font-bold text-slate-900">第 1 個月（試營運預熱）</td>
+                  <td class="px-6 py-3.5 font-mono">80 組</td>
+                  <td class="px-6 py-3.5 font-mono">20,000</td>
+                  <td class="px-6 py-3.5 font-mono">8,000</td>
+                  <td class="px-6 py-3.5 font-mono font-semibold text-brand-700">+12,000</td>
+                  <td class="px-6 py-3.5"><span class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">累計 NT$ 12,000 (進度 25%)</span></td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-3.5 font-bold text-slate-900">第 2 個月（口碑擴散期）</td>
+                  <td class="px-6 py-3.5 font-mono">120 組</td>
+                  <td class="px-6 py-3.5 font-mono">30,000</td>
+                  <td class="px-6 py-3.5 font-mono">12,000</td>
+                  <td class="px-6 py-3.5 font-mono font-semibold text-brand-700">+18,000</td>
+                  <td class="px-6 py-3.5"><span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-semibold">累計 NT$ 30,000 (進度 62.5%)</span></td>
+                </tr>
+                <tr class="bg-emerald-50/50">
+                  <td class="px-6 py-3.5 font-bold text-brand-900">第 3 個月（企業認養加入）</td>
+                  <td class="px-6 py-3.5 font-mono font-bold">150 組</td>
+                  <td class="px-6 py-3.5 font-mono font-bold">37,500</td>
+                  <td class="px-6 py-3.5 font-mono">15,000</td>
+                  <td class="px-6 py-3.5 font-mono font-bold text-brand-700">+22,500</td>
+                  <td class="px-6 py-3.5"><span class="px-2.5 py-1 rounded-full bg-brand-600 text-white text-xs font-bold">累計 NT$ 52,500（淨賺 +4,500 🎉）</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- =============================================================== -->
+      <!-- 步驟 3：資源供應鏈與風險應變備案                                -->
+      <!-- =============================================================== -->
+      <div id="final-step3" class="scroll-mt-36 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-bold text-brand-700 uppercase tracking-widest">Final Step 03 • Supply Chain & Risk Contingency</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">3. 資源供應鏈盤點與三大風險應變備案（Plan B）</h3>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 self-start">
+            <i class="fa-solid fa-truck-fast"></i> 營運韌性防線
+          </span>
+        </div>
+
+        <!-- 核心資源與供應鏈三端 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-boxes-stacked"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 mb-2">食材與物流收運端</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              對接果菜市場格外品、量販即期烘焙與食物銀行乾糧，採「每週二、五固定冷鏈巡迴收運＋群組即時通報」雙軌制，確保食材鮮度與多樣性。
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-kitchen-set"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 mb-2">共享廚房與合規端</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              承租合格社區共享商用廚房離峰時段，由丙／乙級證照廚師把關 GHP 衛生規範、簽署《善意捐贈免責 MOU》並投保產品責任險。
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-qrcode"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 mb-2">金流與數位核銷端</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              商業訂購導入 LINE Pay / 街口支付（免月租費）；受助者由里長與社工核發「數位 QR Code 待用餐卡」，免排隊即領、維護尊嚴。
+            </p>
+          </div>
+        </div>
+
+        <!-- 三大營運風險與緊急備案 -->
+        <h4 class="font-bold text-slate-900 text-base mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-shield-virus text-red-600"></i>
+          上市後三大營運風險與緊急應變備案（Plan B）
+        </h4>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-red-200/80 bg-red-50/40 p-6">
+            <div class="text-xs font-bold text-red-700 mb-1">風險 01｜原料供應波動</div>
+            <h5 class="font-bold text-slate-900 text-sm mb-3">生鮮來料突發斷鏈或單品暴倉</h5>
+            <div class="text-xs text-slate-700 bg-white p-3.5 rounded-xl border border-red-100 leading-relaxed">
+              <strong class="text-brand-700">Plan B 備案：</strong>常備 3 天份「白米、麵條、豆類」乾糧安全庫存；若遇大量同類蔬果湧入，立即啟動急凍加工成「高湯磚」與「醃漬常備菜」，將保存期延長 30 天。
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-amber-200/80 bg-amber-50/40 p-6">
+            <div class="text-xs font-bold text-amber-700 mb-1">風險 02｜食安客訴風險</div>
+            <h5 class="font-bold text-slate-900 text-sm mb-3">受助者或顧客反應餐食腸胃不適</h5>
+            <div class="text-xs text-slate-700 bg-white p-3.5 rounded-xl border border-amber-100 leading-relaxed">
+              <strong class="text-brand-700">Plan B 備案：</strong>2 小時內由創辦人親自致電關懷並負擔醫療檢查，立即調閱 48 小時留樣送第三方檢驗，暫停同批次食材並啟動產品責任險與 MOU 免責護城河。
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-blue-200/80 bg-blue-50/40 p-6">
+            <div class="text-xs font-bold text-blue-700 mb-1">風險 03｜社區鄰避效應</div>
+            <h5 class="font-bold text-slate-900 text-sm mb-3">街頭排隊人潮引發周邊鄰里抗議</h5>
+            <div class="text-xs text-slate-700 bg-white p-3.5 rounded-xl border border-blue-100 leading-relaxed">
+              <strong class="text-brand-700">Plan B 備案：</strong>全面改採「社工預約＋QR Code 分流領餐」，將領餐時段分散至離峰時間，並定期邀請里民與長者參與「週五共好茶會」，化鄰避為社區共融。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =============================================================== -->
+      <!-- 步驟 4：12 週視覺化執行甘特圖                                   -->
+      <!-- =============================================================== -->
+      <div id="final-step4" class="scroll-mt-36 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-bold text-brand-700 uppercase tracking-widest">Final Step 04 • 12-Week Execution Gantt Chart</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">4. 專案落地 12 週視覺化執行甘特圖</h3>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 self-start">
+            <i class="fa-solid fa-calendar-check"></i> 4 階段 × 12 週推進
+          </span>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-slate-200">
+          <table class="w-full text-left border-collapse min-w-[820px]">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs">
+                <th class="p-3.5 font-bold w-56">執行階段與核心任務</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W1</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W2</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W3</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W4</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W5</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W6</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W7</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W8</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W9</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W10</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W11</th>
+                <th class="p-2 text-center font-mono border-l border-slate-700">W12</th>
+                <th class="p-3.5 font-bold border-l border-slate-700 w-52">預期產出與查核點</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-xs">
+              <!-- Phase 1 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3.5">
+                  <div class="font-bold text-slate-900">階段一｜籌備打樣期</div>
+                  <div class="text-slate-500 mt-0.5">共享廚房簽約、冷鏈進駐、MOU 定稿與首批小農對接</div>
+                </td>
+                <td colspan="3" class="p-1.5 border-l border-slate-200">
+                  <div class="h-7 rounded-lg bg-gradient-to-r from-brand-500 to-brand-600 text-white font-bold flex items-center justify-center shadow-sm">W1–W3 合規建置</div>
+                </td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="p-3.5 border-l border-slate-200 text-slate-700">
+                  <span class="font-semibold text-brand-700">查核點：</span>完成食安檢核與 3 道黑箱標準食譜定版
+                </td>
+              </tr>
+              <!-- Phase 2 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3.5">
+                  <div class="font-bold text-slate-900">階段二｜種子用戶預熱期</div>
+                  <div class="text-slate-500 mt-0.5">30 位社區民眾與社工盲測、拍攝 6 支續食變身短影音</div>
+                </td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td colspan="3" class="p-1.5 border-l border-slate-200">
+                  <div class="h-7 rounded-lg bg-gradient-to-r from-warm-500 to-warm-600 text-white font-bold flex items-center justify-center shadow-sm">W4–W6 試餐口碑</div>
+                </td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="p-3.5 border-l border-slate-200 text-slate-700">
+                  <span class="font-semibold text-warm-700">查核點：</span>回收 30 份滿意度問卷且評分 ≥ 4.6/5
+                </td>
+              </tr>
+              <!-- Phase 3 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3.5">
+                  <div class="font-bold text-slate-900">階段三｜正式上市推廣期</div>
+                  <div class="text-slate-500 mt-0.5">開賣共好倍愛組、啟動盲盒料理挑戰與 KOC 互惠開箱</div>
+                </td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td colspan="3" class="p-1.5 border-l border-slate-200">
+                  <div class="h-7 rounded-lg bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-bold flex items-center justify-center shadow-sm">W7–W9 上市爆發</div>
+                </td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="p-3.5 border-l border-slate-200 text-slate-700">
+                  <span class="font-semibold text-blue-700">查核點：</span>單月突破 120 組並供出 120 份待用餐
+                </td>
+              </tr>
+              <!-- Phase 4 -->
+              <tr class="hover:bg-slate-50">
+                <td class="p-3.5">
+                  <div class="font-bold text-slate-900">階段四｜數據復盤迭代期</div>
+                  <div class="text-slate-500 mt-0.5">發布季度 ESG 減碳報告、簽約企業包月認養與損益檢核</div>
+                </td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td><td class="border-l border-slate-100"></td>
+                <td colspan="3" class="p-1.5 border-l border-slate-200">
+                  <div class="h-7 rounded-lg bg-gradient-to-r from-teal-500 to-emerald-600 text-white font-bold flex items-center justify-center shadow-sm">W10–W12 損益平衡</div>
+                </td>
+                <td class="p-3.5 border-l border-slate-200 text-slate-700">
+                  <span class="font-semibold text-teal-700">查核點：</span>累計達 320 組正式跨過損益平衡點
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- =============================================================== -->
+      <!-- 步驟 5：公關事件行銷與心理溢價促銷方案                          -->
+      <!-- =============================================================== -->
+      <div id="final-step5" class="scroll-mt-36 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-bold text-brand-700 uppercase tracking-widest">Final Step 05 • PR Event Marketing & Psychological Pricing</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">5. 公關事件行銷與不殺價心理溢價促銷方案</h3>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-purple-50 text-purple-700 border border-purple-200 self-start">
+            <i class="fa-solid fa-bullhorn"></i> CH07 事件 × CH08 促銷心理學
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- 左：公關事件行銷 -->
+          <div class="rounded-3xl bg-gradient-to-br from-slate-900 to-slate-800 text-white p-8 flex flex-col justify-between shadow-lg">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-warm-500/20 text-warm-400 text-xs font-bold border border-warm-500/30 mb-4">
+                <i class="fa-solid fa-sparkles"></i> 零預算引爆話題｜事件行銷
+              </div>
+              <h4 class="text-xl sm:text-2xl font-extrabold mb-3">《社區主廚「醜蔬果盲盒」極限料理挑戰》</h4>
+              <ul class="space-y-3 text-sm text-slate-300 leading-relaxed">
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-bolt text-warm-400 mt-1"></i>
+                  <span><strong class="text-white">核心反差場景：</strong>打破「剩食＝次等施捨」刻板印象，邀請在地里長與青年主廚現場拆箱「當日醜蔬果與即期麵包盲盒」，限時 30 分鐘變身成星級質感套餐。</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-hashtag text-brand-400 mt-1"></i>
+                  <span><strong class="text-white">社交貨幣傳播鏈：</strong>開放社區民眾試吃並拍攝前後對比短片上傳 IG Reels / Threads，標記 <code class="text-brand-300">#島嶼續食盲盒挑戰</code> 即可抽免費共好餐券。</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-wallet text-blue-400 mt-1"></i>
+                  <span><strong class="text-white">預算極限控制：</strong>活動總現金支出控制在 <strong>NT$ 2,000 以內</strong>（食材由續食庫存支應），換取數十則真實 UGC 影音與地方媒體導流。</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 右：心理溢價促銷方案 -->
+          <div class="rounded-3xl bg-warm-50/70 border border-warm-200 p-8 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-warm-700 text-xs font-bold border border-warm-200 mb-4">
+                <i class="fa-solid fa-gift"></i> 拒絕流血殺價｜情緒價值促銷
+              </div>
+              <h4 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3">《點亮一盞燈・暖心共好雙人組》</h4>
+              <div class="space-y-3 text-sm text-slate-700 leading-relaxed">
+                <div class="p-3.5 rounded-xl bg-white border border-warm-100">
+                  <strong class="text-slate-900">1. 情感名目包裝：</strong>拒絕「惜食打 8 折」的廉價標籤，改以「買一份自己吃，同時請社區需要幫助的朋友吃一頓熱飯」的榮譽感包裝。
+                </div>
+                <div class="p-3.5 rounded-xl bg-white border border-warm-100">
+                  <strong class="text-slate-900">2. 贈品溢價機制：</strong>維持 NT$ 250 原價，限時加贈<strong>「手繪島嶼感謝卡＋個人專屬減碳徽章貼紙」</strong>（可掃碼查看自己減少多少 CO<sub>2</sub>e；贈品成本僅 NT$ 12，但感知情緒價值超過 NT$ 150）。
+                </div>
+                <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+                  <strong><i class="fa-solid fa-check-double text-emerald-600 mr-1"></i> 促銷保本檢核：</strong>加贈後每組淨毛利仍高達 <strong>NT$ 138</strong>（毛利率 <strong>55.2%</strong>），確保賣越多越能支撐免費待用餐、絕不虧本衝量！
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =============================================================== -->
+      <!-- 步驟 6：30/60/90 天量化 KPI 儀表板與軸轉機制                    -->
+      <!-- =============================================================== -->
+      <div id="final-step6" class="scroll-mt-36 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-bold text-brand-700 uppercase tracking-widest">Final Step 06 • 30/60/90-Day KPI Dashboard & Pivot Rules</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">6. 30 / 60 / 90 天量化 KPI 儀表板與軸轉（Pivot）機制</h3>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-slate-900 text-white self-start">
+            <i class="fa-solid fa-gauge-high text-brand-400"></i> 數據驅動迭代
+          </span>
+        </div>
+
+        <!-- 30 / 60 / 90 天三欄儀表板 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+          <!-- 30 天 -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-sm font-extrabold text-slate-900">上線 30 天｜驗證期</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700">MVP 檢驗</span>
+            </div>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+              <li class="flex justify-between border-b border-slate-200/70 pb-1.5"><span>官網不重複訪客</span><strong class="font-mono text-slate-900">500 人</strong></li>
+              <li class="flex justify-between border-b border-slate-200/70 pb-1.5"><span>預購下單轉化率</span><strong class="font-mono text-brand-700">≥ 12%</strong></li>
+              <li class="flex justify-between border-b border-slate-200/70 pb-1.5"><span>累計共好組銷量</span><strong class="font-mono text-slate-900">80 組</strong></li>
+              <li class="flex justify-between border-b border-slate-200/70 pb-1.5"><span>搶救剩食重量</span><strong class="font-mono text-slate-900">250 kg</strong></li>
+              <li class="flex justify-between"><span>顧客滿意度評分</span><strong class="font-mono text-warm-600">≥ 4.6 / 5.0</strong></li>
+            </ul>
+          </div>
+
+          <!-- 60 天 -->
+          <div class="rounded-2xl border border-brand-200 bg-brand-50/40 p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-sm font-extrabold text-slate-900">上線 60 天｜成長期</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-brand-100 text-brand-700">口碑擴散</span>
+            </div>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+              <li class="flex justify-between border-b border-brand-200/60 pb-1.5"><span>累計官網訪客</span><strong class="font-mono text-slate-900">1,500 人</strong></li>
+              <li class="flex justify-between border-b border-brand-200/60 pb-1.5"><span>#盲盒挑戰 UGC 分享</span><strong class="font-mono text-brand-700">≥ 25 則</strong></li>
+              <li class="flex justify-between border-b border-brand-200/60 pb-1.5"><span>累計共好組銷量</span><strong class="font-mono text-slate-900">200 組</strong></li>
+              <li class="flex justify-between border-b border-brand-200/60 pb-1.5"><span>首購客回購率</span><strong class="font-mono text-brand-700">≥ 25%</strong></li>
+              <li class="flex justify-between"><span>簽約食材夥伴數</span><strong class="font-mono text-slate-900">≥ 5 家</strong></li>
+            </ul>
+          </div>
+
+          <!-- 90 天 -->
+          <div class="rounded-2xl border-2 border-brand-500 bg-slate-900 text-white p-6 shadow-md">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-sm font-extrabold text-white">上線 90 天｜獲利期</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-brand-500 text-slate-950">跨過 BEP</span>
+            </div>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+              <li class="flex justify-between border-b border-slate-700 pb-1.5"><span>累計成交突破</span><strong class="font-mono text-warm-400">350 組 🎉</strong></li>
+              <li class="flex justify-between border-b border-slate-700 pb-1.5"><span>LINE 高黏著會員</span><strong class="font-mono text-white">≥ 80 位</strong></li>
+              <li class="flex justify-between border-b border-slate-700 pb-1.5"><span>企業 ESG 包月認養</span><strong class="font-mono text-brand-400">≥ 2 家</strong></li>
+              <li class="flex justify-between border-b border-slate-700 pb-1.5"><span>累計供出待用餐</span><strong class="font-mono text-white">350+ 份</strong></li>
+              <li class="flex justify-between"><span>累計減少碳排放</span><strong class="font-mono text-emerald-400">≥ 2.5 tCO<sub>2</sub>e</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 顧客回饋機制 + 軸轉預警紅線 -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 mb-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-lg shrink-0">
+            <i class="fa-solid fa-comment-dots"></i>
+          </div>
+          <div class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <strong class="text-slate-900">顧客回饋收集機制：</strong>每份餐盒隨袋附上 3 題 QR Code 極簡滿意度問卷，填寫即贈「下次免費加菜／續湯券」，每週日固定復盤流量、轉化與回購數據。
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-5 rounded-2xl bg-red-50/70 border border-red-200">
+            <div class="text-xs font-extrabold text-red-700 uppercase tracking-wider mb-1">
+              <i class="fa-solid fa-circle-exclamation mr-1"></i> 軸轉（Pivot）預警紅線一
+            </div>
+            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+              <strong>觸發條件：</strong>上線 30 天官網訪客達 500 人但下單轉化率低於 <strong>4%</strong>。<br>
+              <strong class="text-brand-800">立即行動：</strong>檢討首頁「待用餐透明流向證明」，立即補上每週真實供餐紀錄、受助者感謝回饋與食材檢驗報告，消除信任門檻。
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <div class="text-xs font-extrabold text-amber-700 uppercase tracking-wider mb-1">
+              <i class="fa-solid fa-circle-exclamation mr-1"></i> 軸轉（Pivot）預警紅線二
+            </div>
+            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+              <strong>觸發條件：</strong>首購滿意度 ≥ 4.5 分，但 60 天回購率低於 <strong>15%</strong>。<br>
+              <strong class="text-brand-800">立即行動：</strong>調整菜單變化頻率（增加每週異國風味主題週）並推出「上班族 5 餐電子寄杯券」，透過 LINE 官方帳號週一推播提醒訂餐。
             </p>
           </div>
         </div>
